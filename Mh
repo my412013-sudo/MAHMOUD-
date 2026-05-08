@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>المملكة العربية الفالكرية</title>
+
+<style>
+
+/* =========================
+   إعدادات عامة
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* =========================
+   الهيدر
+========================= */
+header{
+    background:linear-gradient(90deg,#111,#1f1f1f);
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+header h1{
+    color:#ffd700;
+    font-size:35px;
+}
+
+header p{
+    color:#aaa;
+    margin-top:10px;
+}
+
+/* =========================
+   القائمة
+========================= */
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    background:#151515;
+    padding:15px;
+}
+
+nav button{
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    background:#00c3ff;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+nav button:hover{
+    background:#0099cc;
+}
+
+/* =========================
+   الأقسام
+========================= */
+.section{
+    display:none;
+    padding:25px;
+}
+
+.active{
+    display:block;
+}
+
+/* =========================
+   الكروت
+========================= */
+.card{
+    background:#1b1b1b;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.card h2{
+    color:#00c3ff;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.8;
+    color:#ddd;
+}
+
+/* =========================
+   الأخبار
+========================= */
+.news{
+    background:#222;
+    padding:15px;
+    border-radius:12px;
+    margin-top:15px;
+}
+
+/* =========================
+   الإدخال
+========================= */
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    background:#2a2a2a;
+    color:white;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+.submit-btn{
+    margin-top:15px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#00ff88;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:#00cc6e;
+}
+
+/* =========================
+   القرارات
+========================= */
+.decision{
+    background:#222;
+    padding:15px;
+    border-right:5px solid #ffd700;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+/* =========================
+   الإحصائيات
+========================= */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.stat{
+    background:#1f1f1f;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.stat h3{
+    color:#00ff88;
+    font-size:30px;
+}
+
+/* =========================
+   الملف الشخصي
+========================= */
+.profile{
+    background:#222;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    text-align:center;
+}
+
+.profile img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #00c3ff;
+    margin-bottom:15px;
+}
+
+.rank{
+    color:#ffd700;
+    margin-top:10px;
+    font-size:20px;
+}
+
+/* =========================
+   الفوتر
+========================= */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    margin-top:40px;
+    color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>👑 المملكة العربية الفالكرية</h1>
+
+<p>
+الموقع الرسمي للدولة الفالكرية
+</p>
+
+</header>
+
+<!-- القائمة -->
+<nav>
+
+<button onclick="showSection('home')">🏛 الرئيسية</button>
+
+<button onclick="showSection('profilePage')">👤 الملف الشخصي</button>
+
+<button onclick="showSection('news')">📰 الأخبار</button>
+
+<button onclick="showSection('army')">⚔ التجنيد</button>
+
+<button onclick="showSection('decisions')">📜 القرارات</button>
+
+<button onclick="showSection('economy')">💰 الاقتصاد</button>
+
+<button onclick="showSection('about')">🌍 عن المملكة</button>
+
+</nav>
+
+<!-- الرئيسية -->
+<div id="home" class="section active">
+
+<div class="card">
+
+<h2>👑 مرحبًا بكم</h2>
+
+<p>
+مرحبًا بكم في الموقع الرسمي للمملكة العربية الفالكرية،
+إحدى أعظم الممالك الحديثة وأكثرها قوة وتطورًا.
+تتميز المملكة بجيش منظم واقتصاد قوي ومشاريع مستقبلية ضخمة،
+وتسعى دائمًا إلى تحقيق القوة والاستقرار والتقدم الحضاري.
+</p>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h3>12M</h3>
+<p>عدد السكان</p>
+</div>
+
+<div class="stat">
+<h3>950K</h3>
+<p>قوة الجيش</p>
+</div>
+
+<div class="stat">
+<h3>$5T</h3>
+<p>الاقتصاد</p>
+</div>
+
+<div class="stat">
+<h3>$42K</h3>
+<p>الدخل الفردي</p>
+</div>
+
+<div class="stat">
+<h3>150</h3>
+<p>المشاريع الوطنية</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- الملف الشخصي -->
+<div id="profilePage" class="section">
+
+<div class="card">
+
+<h2>👤 إنشاء ملف شخصي</h2>
+
+<input type="text" id="nameInput" placeholder="اكتب اسمك">
+
+<input type="text" id="rankInput" placeholder="اكتب رتبتك">
+
+<input type="file" id="imgInput">
+
+<button class="submit-btn" onclick="saveProfile()">
+حفظ الملف الشخصي
+</button>
+
+<div class="profile">
+
+<img id="profileImg"
+src="https://via.placeholder.com/120">
+
+<h2 id="profileName">مواطن فالكرية</h2>
+
+<div class="rank" id="profileRank">
+رتبة: غير محددة
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- الأخبار -->
+<div id="news" class="section">
+
+<div class="card">
+
+<h2>📰 المجلة الإخبارية</h2>
+
+<div class="news">
+<h3>⚔ تدريبات عسكرية ضخمة</h3>
+<p>
+أعلنت وزارة الدفاع الفالكرية عن تدريبات عسكرية جديدة
+لتطوير قدرات الجيش ورفع الجاهزية القتالية.
+</p>
+</div>
+
+<div class="news">
+<h3>🏗 افتتاح مدينة مستقبلية</h3>
+<p>
+افتتح الملك مشروع مدينة فالكر المستقبلية
+التي تعتمد بالكامل على الذكاء الاصطناعي.
+</p>
+</div>
+
+<div class="news">
+<h3>💰 نمو الاقتصاد</h3>
+<p>
+حقق الاقتصاد الفالكري نموًا قياسيًا هذا العام
+بفضل الاستثمارات والتجارة العالمية.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- التجنيد -->
+<div id="army" class="section">
+
+<div class="card">
+
+<h2>⚔ التقديم للتجنيد</h2>
+
+<input type="text" placeholder="الاسم الكامل">
+
+<input type="number" placeholder="العمر">
+
+<input type="text" placeholder="الرتبة المطلوبة">
+
+<textarea placeholder="اكتب معلوماتك أو خبراتك"></textarea>
+
+<button class="submit-btn" onclick="joinArmy()">
+إرسال طلب التجنيد
+</button>
+
+</div>
+
+</div>
+
+<!-- القرارات -->
+<div id="decisions" class="section">
+
+<div class="card">
+
+<h2>📜 القرارات الملكية</h2>
+
+<div class="decision">
+👑 قرار ملكي بزيادة ميزانية الجيش
+وتطوير الصناعات العسكرية.
+</div>
+
+<div class="decision">
+🏗 إطلاق مشروع المدن الذكية الجديدة.
+</div>
+
+<div class="decision">
+💰 تخفيض الضرائب على التجارة الداخلية.
+</div>
+
+</div>
+
+</div>
+
+<!-- الاقتصاد -->
+<div id="economy" class="section">
+
+<div class="card">
+
+<h2>💰 اقتصاد المملكة</h2>
+
+<p>
+يعتمد اقتصاد المملكة العربية الفالكرية على التجارة العالمية،
+والطاقة، والتكنولوجيا الحديثة، والصناعات العسكرية.
+وتعتبر المملكة من أقوى الاقتصادات في العالم الخيالي،
+حيث تجاوز اقتصادها 5 تريليون دولار مع ارتفاع كبير في مستوى الدخل الفردي،
+وتطور هائل في المشاريع القومية والاستثمارات الدولية.
+</p>
+
+</div>
+
+</div>
+
+<!-- عن المملكة -->
+<div id="about" class="section">
+
+<div class="card">
+
+<h2>🌍 عن المملكة الفالكرية</h2>
+
+<p>
+المملكة العربية الفالكرية دولة حديثة قوية،
+اشتهرت بالتطور العسكري والاقتصادي،
+كما أنها تمتلك مدنًا مستقبلية ومشاريع قومية ضخمة.
+وتسعى دائمًا إلى الهيمنة الاقتصادية والتقدم الحضاري.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+🌍 المملكة العربية الفالكرية — جميع الحقوق محفوظة
+
+</footer>
+
+<script>
+
+/* تغيير الأقسام */
+function showSection(id){
+
+document.querySelectorAll(".section")
+.forEach(sec=>{
+
+sec.classList.remove("active");
+
+});
+
+document.getElementById(id)
+.classList.add("active");
+
+}
+
+/* التجنيد */
+function joinArmy(){
+
+alert("✅ تم إرسال طلب التجنيد بنجاح");
+
+}
+
+/* الملف الشخصي */
+function saveProfile(){
+
+let name =
+document.getElementById("nameInput").value;
+
+let rank =
+document.getElementById("rankInput").value;
+
+let file =
+document.getElementById("imgInput").files[0];
+
+if(name){
+document.getElementById("profileName")
+.innerText = name;
+}
+
+if(rank){
+document.getElementById("profileRank")
+.innerText = "الرتبة: " + rank;
+}
+
+if(file){
+
+let reader = new FileReader();
+
+reader.onload = function(e){
+
+document.getElementById("profileImg")
+.src = e.target.result;
+
+}
+
+reader.readAsDataURL(file);
+
+}
+
+alert("✅ تم حفظ الملف الشخصي");
+
+}
+
+</script>
+
+</body>
+</html>
